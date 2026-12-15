@@ -8,7 +8,7 @@
 
 ## Rules and decisions
 - Test page for the chat-log-keeper skill.
-- Chat log saves automatically after every reply that changes the project; visible messages only.
+- Chat log saves automatically on every message the user sends (no need to say "save the chat"); visible messages only.
 - index.html is always published as an artifact.
 - Each project gets its own GitHub repo connected to Vercel.
 
@@ -49,3 +49,23 @@ Most of the test worked, but creating the GitHub repo was blocked. The page was 
 **User:** try creating
 
 **Claude:** Created the repo `AdrianK2013/chat-log-demo` in the built-in browser, pushed index.html and this log, and connected the repo to the Vercel project so every push deploys automatically.
+
+**User:** so now does the chat update by every message
+
+**Claude:** Not on every message. It saves at the end of any reply where I changed something in the project, like code, files or a deploy.
+
+Messages where nothing changes, like this question and my answer, aren't saved right away. They go into the next save, so nothing gets lost. You can still say "save the chat" whenever you want it saved right now.
+
+I set it up this way on purpose. Each save is a GitHub commit that also triggers a Vercel deploy, so saving on every message would fill the repo with commits and deploys. It's also closer to the "log every message" setup that tripped the filter before.
+
+If you'd still rather it save after every single message, I can change the skill to do that.
+
+**User:** add to memory no need to save the chat it justs knows to do it on every send
+
+**Claude:** Got it. You'll never have to say "save the chat," and the log saves every time you send a message.
+
+The skill still says to save only after replies that change the project, so the two don't match yet. Want me to update the skill so it also saves on every message? That way it works the same in any new chat.
+
+**User:** hi
+
+**Claude:** Hey! This message got saved to the chat log too, so saving on every send is working. What's next: should I update the skill to match, or do you want to get back to one of your projects?
