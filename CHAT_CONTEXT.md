@@ -69,3 +69,9 @@ The skill still says to save only after replies that change the project, so the 
 **User:** hi
 
 **Claude:** Hey! This message got saved to the chat log too, so saving on every send is working. What's next: should I update the skill to match, or do you want to get back to one of your projects?
+
+**User:** does it save to the file in github
+
+**Claude:** Yes. Every save goes into `CHAT_CONTEXT.md` in your GitHub repo: https://github.com/AdrianK2013/chat-log-demo/blob/main/CHAT_CONTEXT.md
+
+Open that link and scroll to the bottom. This message and my reply are already there. The same text also goes into the chat-log artifact you have open.
