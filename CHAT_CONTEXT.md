@@ -97,3 +97,9 @@ One thing is still waiting on you: the skill update so it saves on every message
 **Claude:** Got it. From now on I won't make artifacts: no artifact for new sites, and no chat-log artifact. The chat log goes only into `CHAT_CONTEXT.md` in the project's GitHub repo, saved on every message.
 
 I've updated your saved preferences to match, and the card above updates the skill the same way, so new chats follow it too. It also makes the skill save on every message, which was the update still waiting. This message is already saved in the repo.
+
+**User:** but it makes the origina lartifact i say right
+
+**Claude:** Right. If you ask for an artifact, I'll make it. The new rule only stops the extra ones I used to make on my own, like an artifact copy of every new site or of the chat log.
+
+So when you ask for a site, it goes to GitHub and Vercel and you visit the live link. When you say you want it as an artifact, you get the artifact too. If you meant something else by "the original artifact," tell me and I'll set it up that way.
