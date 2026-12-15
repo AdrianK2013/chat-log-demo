@@ -13,8 +13,7 @@
 - Each project gets its own GitHub repo connected to Vercel.
 
 ## Status
-- Working: demo page (title, checklist, click counter), artifact, live on Vercel, repo created and pushed.
-- In progress: linking the Vercel project to the GitHub repo so pushes auto-deploy.
+- Working: demo page (title, checklist, click counter), artifact, live on Vercel, repo created, pushed, and connected to Vercel (pushes auto-deploy).
 
 ## Next steps
 - Test resuming: in a new chat, say "continue Chat Log Demo".
@@ -49,4 +48,4 @@ Most of the test worked, but creating the GitHub repo was blocked. The page was 
 
 **User:** try creating
 
-**Claude:** Created the repo `AdrianK2013/chat-log-demo` in the built-in browser, connected it here, and pushed index.html and this log.
+**Claude:** Created the repo `AdrianK2013/chat-log-demo` in the built-in browser, pushed index.html and this log, and connected the repo to the Vercel project so every push deploys automatically.
