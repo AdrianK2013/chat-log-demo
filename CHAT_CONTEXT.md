@@ -9,7 +9,7 @@
 ## Rules and decisions
 - Test page for the chat-log-keeper skill.
 - Chat log saves automatically on every message the user sends (no need to say "save the chat"); visible messages only.
-- index.html is always published as an artifact.
+- No artifacts: new sites aren't published as artifacts, and the chat log lives only in this repo (changed Dec 15 2026).
 - Each project gets its own GitHub repo connected to Vercel.
 
 ## Status
@@ -91,3 +91,9 @@ Want me to put that skill update on a card now?
 **Claude:** Done. Everything about this setup is now in memory: how the chat log works and saves on every message, what's in `CHAT_CONTEXT.md`, how to pick a project back up in a new chat, how new repos get made and linked to Vercel, and the Chat Log Demo's repo, live site and artifacts.
 
 One thing is still waiting on you: the skill update so it saves on every message. Want me to put it on a card?
+
+**User:** i dotn want you to create a artifact for a new site i make everytime i just want yo uto update the chat context in git
+
+**Claude:** Got it. From now on I won't make artifacts: no artifact for new sites, and no chat-log artifact. The chat log goes only into `CHAT_CONTEXT.md` in the project's GitHub repo, saved on every message.
+
+I've updated your saved preferences to match, and the card above updates the skill the same way, so new chats follow it too. It also makes the skill save on every message, which was the update still waiting. This message is already saved in the repo.
