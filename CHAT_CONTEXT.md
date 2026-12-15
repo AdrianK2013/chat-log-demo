@@ -85,3 +85,9 @@ Open that link and scroll to the bottom. This message and my reply are already t
 - **The skill still needs one update.** Your saved preference says to save on every message, but the skill text says to save only after changes. Updating the skill makes every chat behave the same, even if the preference gets missed.
 
 Want me to put that skill update on a card now?
+
+**User:** can you add everythig nesscaesary to memory know
+
+**Claude:** Done. Everything about this setup is now in memory: how the chat log works and saves on every message, what's in `CHAT_CONTEXT.md`, how to pick a project back up in a new chat, how new repos get made and linked to Vercel, and the Chat Log Demo's repo, live site and artifacts.
+
+One thing is still waiting on you: the skill update so it saves on every message. Want me to put it on a card?
