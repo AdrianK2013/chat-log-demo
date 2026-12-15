@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chat Log Demo</title>
+<style>
+  :root { --bg:#0f172a; --card:#1e293b; --ink:#e2e8f0; --muted:#94a3b8; --accent:#38bdf8; --ok:#4ade80; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; background:var(--bg); color:var(--ink);
+         min-height:100vh; display:flex; align-items:center; justify-content:center; padding:24px; }
+  .card { background:var(--card); border-radius:16px; padding:32px; max-width:520px; width:100%;
+          box-shadow:0 20px 50px rgba(0,0,0,.35); }
+  h1 { font-size:1.6rem; margin-bottom:6px; }
+  p.sub { color:var(--muted); margin-bottom:24px; }
+  ul { list-style:none; display:grid; gap:12px; margin-bottom:24px; }
+  li { display:flex; gap:10px; align-items:center; padding:12px 14px; background:rgba(255,255,255,.04); border-radius:10px; }
+  .dot { width:10px; height:10px; border-radius:50%; background:var(--ok); flex:none; }
+  button { width:100%; padding:14px; border:0; border-radius:10px; background:var(--accent); color:#0f172a;
+           font-size:1rem; font-weight:700; cursor:pointer; transition:transform .1s; }
+  button:active { transform:scale(.98); }
+  #count { text-align:center; margin-top:14px; color:var(--muted); }
+</style>
+</head>
+<body>
+  <div class="card">
+    <h1>🧪 Chat Log Demo</h1>
+    <p class="sub">A test page for the chat-log-keeper skill.</p>
+    <ul>
+      <li><span class="dot"></span>index.html published as an artifact</li>
+      <li><span class="dot"></span>Pushed to its own GitHub repo</li>
+      <li><span class="dot"></span>Live on Vercel</li>
+      <li><span class="dot"></span>CHAT_CONTEXT.md saved in the repo</li>
+    </ul>
+    <button id="btn">Click me</button>
+    <div id="count">Clicks: 0</div>
+  </div>
+<script>
+  let n = 0;
+  const c = document.getElementById('count');
+  document.getElementById('btn').addEventListener('click', () => { c.textContent = 'Clicks: ' + (++n); });
+</script>
+</body>
+</html>
