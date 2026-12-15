@@ -75,3 +75,13 @@ The skill still says to save only after replies that change the project, so the 
 **Claude:** Yes. Every save goes into `CHAT_CONTEXT.md` in your GitHub repo: https://github.com/AdrianK2013/chat-log-demo/blob/main/CHAT_CONTEXT.md
 
 Open that link and scroll to the bottom. This message and my reply are already there. The same text also goes into the chat-log artifact you have open.
+
+**User:** so i can use this i nany chat now
+
+**Claude:** Yes, mostly. The skill and your saved preference are on your account, not tied to this chat, so any new chat will pick them up. A few things to know:
+
+- **Each project keeps its own log.** The first time we work on Geoker, Stash or another project in a chat, I'll add a `CHAT_CONTEXT.md` to that project's repo, and from then on it saves with every message.
+- **New repos are created in the built-in browser.** This workspace can't create GitHub repos directly, so for a brand-new project I'll make the repo there, the way I did today. That only works while the Claude desktop app is open on your computer.
+- **The skill still needs one update.** Your saved preference says to save on every message, but the skill text says to save only after changes. Updating the skill makes every chat behave the same, even if the preference gets missed.
+
+Want me to put that skill update on a card now?
