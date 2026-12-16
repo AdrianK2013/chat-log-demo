@@ -9,7 +9,7 @@
 ## Rules and decisions
 - Test page for the chat-log-keeper skill.
 - Chat log saves automatically on every message the user sends (no need to say "save the chat"); visible messages only.
-- No artifacts: new sites aren't published as artifacts, and the chat log lives only in this repo (changed Dec 15 2026).
+- index.html is always made into an artifact, and changes are pushed as updates to that same artifact; the chat log lives only in this repo.
 - Each project gets its own GitHub repo connected to Vercel.
 
 ## Status
@@ -114,3 +114,13 @@ I'm guessing you meant: don't make a new artifact every time, but keep updating 
 - **Keep the chat log in git only.**
 
 Is that right? If so, I'll put the change on a card.
+
+**User:** i said i want you to never just create index.html instead always make it into artifact and push updates
+
+**Claude:** You're right, I got that wrong last night. I've fixed it:
+
+- **index.html is always an artifact.** I'll never hand over a bare index.html. The first time a project's page is made, it becomes an artifact automatically.
+- **Updates go to the same artifact.** Every change after that is pushed to that one artifact, not to a new one each time.
+- **The chat log stays in git only**, saved on every message.
+
+I've corrected your saved preferences, and the card above puts the same fix into the skill so new chats follow it too.
