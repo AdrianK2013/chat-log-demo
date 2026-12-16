@@ -199,3 +199,14 @@ It's not a special command, just a normal sentence. Any wording like "let's keep
 - **In a chat that isn't about any project** (homework help, random questions): no. There's no project repo for it to go into, so nothing is saved.
 
 If a normal chat turns into building something, saving starts from that point, in that project's repo.
+
+🔵 **You:** wait how do we add a feature to the ksil lthat is when its related to the project it goes in the chat context but if in same chat we talk abotu something else it doesnt
+
+🟠 **Claude:** That's on the card above. With it, the skill works like this:
+
+- **About the project → saved.** Building, fixing, features, design, deploys, or questions about the project all go into its `CHAT_CONTEXT.md`.
+- **Something else → skipped.** If you switch to homework or a random question in the same chat, those messages stay out of the log.
+- **Another project → its own log.** If you start talking about Geoker in the middle of a Stash chat, those messages go to Geoker's repo.
+- **When it's unclear, it saves.** Missing something is worse than one extra message, and short replies like "ok" or "do it" go with whatever they're answering.
+
+I also added it to my memory so it holds in every chat.
