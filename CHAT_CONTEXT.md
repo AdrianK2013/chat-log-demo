@@ -103,3 +103,14 @@ I've updated your saved preferences to match, and the card above updates the ski
 **Claude:** Right. If you ask for an artifact, I'll make it. The new rule only stops the extra ones I used to make on my own, like an artifact copy of every new site or of the chat log.
 
 So when you ask for a site, it goes to GitHub and Vercel and you visit the live link. When you say you want it as an artifact, you get the artifact too. If you meant something else by "the original artifact," tell me and I'll set it up that way.
+
+**User:** why does the skill make it so it doesnt push updates to artifact anymore
+
+**Claude:** That's from the change last night. You said you didn't want me making an artifact for every new site, just updating the chat context in git. I read that as "no artifacts at all," so I took out every artifact step, including updating artifacts that already exist. That probably went further than you meant.
+
+I'm guessing you meant: don't make a new artifact every time, but keep updating the one a project already has. If so, I'll change the skill to:
+- **Push updates to an existing artifact** whenever its project's index.html changes.
+- **Not make a new artifact** for a new site, unless you ask for one.
+- **Keep the chat log in git only.**
+
+Is that right? If so, I'll put the change on a card.
