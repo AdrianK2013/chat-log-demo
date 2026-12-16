@@ -124,3 +124,15 @@ Is that right? If so, I'll put the change on a card.
 - **The chat log stays in git only**, saved on every message.
 
 I've corrected your saved preferences, and the card above puts the same fix into the skill so new chats follow it too.
+
+**User:** is it good now and if not polish
+
+**Claude:** It worked, but it had a few gaps, so I polished it. The new version is on the card above:
+
+- **The log keeps the whole chat.** Each save adds the new messages to the end and never deletes older ones, and the summary sections at the top get refreshed every time.
+- **No more "Chat log saved" lines.** Since it saves on every message, that line would show up everywhere. I'll only say something if a save fails, and then catch it up on the next one.
+- **No wasted deploys.** Right now every chat-log save also redeploys the site on Vercel. The new version tells Vercel to skip deploys when only the chat log changed.
+- **New repos are covered.** It now says to make new repos in the built-in browser and link them to Vercel there when the tools can't, like today.
+- **One artifact per project.** The artifact link goes in the log, so new chats update the same one and never make a second.
+
+If you save it, I can also switch on that skip-deploy setting for the Chat Log Demo. Want me to?
