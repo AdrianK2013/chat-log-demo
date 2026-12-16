@@ -161,3 +161,20 @@ It all happens automatically. You don't have to do anything.
 🟠 **Claude:** Yes, for each project. Everything for a project stays inside that project's own repo: `CHAT_CONTEXT.md` and the `chat-log` folder with its parts.
 
 Different projects keep separate logs, though. Geoker's chat lives in the Geoker repo, Stash's in the Stash repo, and the demo's in `chat-log-demo`. That way each log only has the conversation about that project, and they don't get mixed up.
+
+🔵 **You:** does this plugin have functionality
+
+🟠 **Claude:** Sort of. It's a skill, not a plugin, and that's an important difference. A skill is a set of written instructions I follow. It has no code that runs by itself. Everything it does happens because I read it and do the steps with my own tools.
+
+When I follow it, here's what it covers:
+- saving every message to `CHAT_CONTEXT.md` in the project's repo (🔵 you, 🟠 me)
+- splitting the log into parts at 100 KB
+- keeping project info in README.md
+- making index.html an artifact and updating that same artifact
+- creating the GitHub repo and connecting it to Vercel
+- picking up a project in a new chat when you say "continue …"
+
+What it can't do on its own:
+- **Run in the background.** It only works while I'm replying in a chat.
+- **Work without GitHub access.** The chat has to be able to reach the repo. New repos also need the Claude desktop app open, since I create them in its browser.
+- **Guarantee I never slip.** It's instructions, not code, so I could occasionally miss a step. If you ever notice a message missing from the log, just tell me and I'll add it.
