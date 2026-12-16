@@ -140,3 +140,18 @@ I'd go with splitting into parts, plus dropping the labels. Want me to set that 
 - **New chats read the latest file first**, and only open older parts when they need something from earlier.
 
 The demo's log is about 11 KB, so it won't split for a while. I've also added the rule to your notes so it holds in every chat.
+
+🔵 **You:** i dont get how the 100kb thign works
+
+🟠 **Claude:** Think of it like a notebook. Every message we send gets written into the notebook (`CHAT_CONTEXT.md`). When it's full, you put it on a shelf and start a new one.
+
+"Full" means 100 KB, which is roughly 15,000–20,000 words, or a few long chats' worth. Right now the demo's notebook is about 11 KB, so it's around a tenth full.
+
+Here's what happens when it fills up:
+1. The full notebook gets moved to a folder called `chat-log` and renamed `part-1.md`.
+2. A new, empty `CHAT_CONTEXT.md` starts, and the newest messages go in there.
+3. When that one fills up too, it becomes `part-2.md`, and so on.
+
+So `CHAT_CONTEXT.md` always has the most recent chat, and the older stuff sits in the `chat-log` folder in order. Nothing gets deleted. It's all split across files so no single file gets huge.
+
+It all happens automatically. You don't have to do anything.
