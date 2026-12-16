@@ -178,3 +178,7 @@ What it can't do on its own:
 - **Run in the background.** It only works while I'm replying in a chat.
 - **Work without GitHub access.** The chat has to be able to reach the repo. New repos also need the Claude desktop app open, since I create them in its browser.
 - **Guarantee I never slip.** It's instructions, not code, so I could occasionally miss a step. If you ever notice a message missing from the log, just tell me and I'll add it.
+
+🔵 **You:** wait do i need to say save chat
+
+🟠 **Claude:** No. It saves on its own every time you send a message, including this one. You never need to say "save the chat."
