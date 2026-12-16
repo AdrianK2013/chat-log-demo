@@ -130,3 +130,13 @@ I've already switched the Chat Log Demo's log to the new format, updated your sa
 - **Shorter replies from me.** Most of the file is my answers, so this makes the biggest difference. I can keep replies tighter in general.
 
 I'd go with splitting into parts, plus dropping the labels. Want me to set that up in the skill and on the demo?
+
+🔵 **You:** make it 100kb then split into another part
+
+🟠 **Claude:** Done. The card above adds the 100 KB rule to the skill:
+
+- **At 100 KB, it splits.** When the next message would push `CHAT_CONTEXT.md` past 100 KB, the whole file moves to `chat-log/part-1.md` (then `part-2.md`, and so on), and a fresh `CHAT_CONTEXT.md` starts with the newest messages.
+- **Nothing gets cut.** Splits only happen between messages, and old parts are never changed.
+- **New chats read the latest file first**, and only open older parts when they need something from earlier.
+
+The demo's log is about 11 KB, so it won't split for a while. I've also added the rule to your notes so it holds in every chat.
