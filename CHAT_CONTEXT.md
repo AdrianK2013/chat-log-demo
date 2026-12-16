@@ -210,3 +210,13 @@ If a normal chat turns into building something, saving starts from that point, i
 - **When it's unclear, it saves.** Missing something is worse than one extra message, and short replies like "ok" or "do it" go with whatever they're answering.
 
 I also added it to my memory so it holds in every chat.
+
+🔵 **You:** it it good now
+
+🟠 **Claude:** Almost. I read through the whole skill and fixed three small gaps on the card above:
+
+- **Older projects:** Geoker, Stash and the rest don't have a README.md or `CHAT_CONTEXT.md` yet. Now the skill creates them the first time each project comes up, and reuses any artifact the project already has instead of making a new one.
+- **Fewer wasted deploys:** the skip-deploy rule only covered `CHAT_CONTEXT.md`. Now it also covers the `chat-log` parts and the README.
+- **Clearer title:** the first section said "every message," but it's really every project message.
+
+There's one thing I'd change that's your call: **the repos are public.** Anyone who finds a repo can read the whole chat log, word for word. Vercel works just as well with private repos, so I'd make new ones private. That includes the demo, if you want. Should I switch to private?
