@@ -182,3 +182,11 @@ What it can't do on its own:
 🔵 **You:** wait do i need to say save chat
 
 🟠 **Claude:** No. It saves on its own every time you send a message, including this one. You never need to say "save the chat."
+
+🔵 **You:** what is continue
+
+🟠 **Claude:** It's how you pick a project back up in a new chat. Say you open a new chat tomorrow, or the old one gets deleted. You type something like "continue Geoker" or "continue Chat Log Demo."
+
+I then go to that project's GitHub repo, read the README.md (live site, artifact link) and `CHAT_CONTEXT.md` (our past conversation), and carry on from where we stopped. You don't have to explain anything again or paste anything in.
+
+It's not a special command, just a normal sentence. Any wording like "let's keep working on Stash" works too.
