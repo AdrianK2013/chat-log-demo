@@ -190,3 +190,12 @@ What it can't do on its own:
 I then go to that project's GitHub repo, read the README.md (live site, artifact link) and `CHAT_CONTEXT.md` (our past conversation), and carry on from where we stopped. You don't have to explain anything again or paste anything in.
 
 It's not a special command, just a normal sentence. Any wording like "let's keep working on Stash" works too.
+
+🔵 **You:** wait when i have normal conversation does it add to the md file
+
+🟠 **Claude:** It depends on the chat.
+
+- **In a chat about a project:** yes, every message gets saved, even casual ones. This chat is about the Chat Log Demo, so all of these questions are in its `CHAT_CONTEXT.md` right now.
+- **In a chat that isn't about any project** (homework help, random questions): no. There's no project repo for it to go into, so nothing is saved.
+
+If a normal chat turns into building something, saving starts from that point, in that project's repo.
