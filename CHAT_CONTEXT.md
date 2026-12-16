@@ -155,3 +155,9 @@ Here's what happens when it fills up:
 So `CHAT_CONTEXT.md` always has the most recent chat, and the older stuff sits in the `chat-log` folder in order. Nothing gets deleted. It's all split across files so no single file gets huge.
 
 It all happens automatically. You don't have to do anything.
+
+🔵 **You:** and this is just in one git repository right
+
+🟠 **Claude:** Yes, for each project. Everything for a project stays inside that project's own repo: `CHAT_CONTEXT.md` and the `chat-log` folder with its parts.
+
+Different projects keep separate logs, though. Geoker's chat lives in the Geoker repo, Stash's in the Stash repo, and the demo's in `chat-log-demo`. That way each log only has the conversation about that project, and they don't get mixed up.
